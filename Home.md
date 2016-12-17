@@ -2,7 +2,7 @@ Welcome to the LingoIO wiki!
 
 
 #Classes
-[ChaoticaCourse]()
+[ChaoticaCourse](https://github.com/ChaoticaDev/LingoIO/wiki/ChaoticaCourse)
 
 [ChaoticaLesson]()
 
