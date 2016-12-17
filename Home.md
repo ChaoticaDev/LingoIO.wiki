@@ -6,6 +6,6 @@ Welcome to the LingoIO wiki!
 
 [ChaoticaLesson](https://github.com/ChaoticaDev/LingoIO/wiki/ChaoticaLesson)
 
-[ChaoticaQuestion]()
+[ChaoticaQuestion](https://github.com/ChaoticaDev/LingoIO/wiki/ChaoticaQuestion)
 
-[ChaoticaTarget]()
+[ChaoticaTarget](https://github.com/ChaoticaDev/LingoIO/wiki/ChaoticaTarget)
