@@ -13,4 +13,4 @@ ChaoticaLanguage | LanguageTo | Language to
 -----
 `ChaoticaQuestion(String __Title, ChaoticaLanguage __LanguageFrom = ChaoticaLanguage.English, ChaoticaLanguage __LanguageTo = ChaoticaLanguage.Spanish)`
 
-private void NotifyPropertyChanged(String propertyName = "") //Allows app to recognize changes in ObservableCollection`
+`private void NotifyPropertyChanged(String propertyName = "") //Allows app to recognize changes in ObservableCollection`
