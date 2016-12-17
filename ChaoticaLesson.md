@@ -1,10 +1,12 @@
 # Class:ChaoticaLesson
 -----
 
-- String Title: Lesson title
-- String Description: Lesson Description
-- String ImageSource: /Assets/{source}.png, Loads lesson image
-- ObservableCollection<ChaoticaQuestion> Questions: Questions assigned to lesson
+Variable Type | Variable Name | Description
+------------ | ------------- | -------------
+String | Title | Lesson title
+String | Description | Lesson Description
+String | ImageSource | /Assets/{source}.png, Loads lesson image
+ObservableCollection<ChaoticaQuestion> | Questions | Questions assigned to lesson
 
 # ChaoticaLesson
 -----
