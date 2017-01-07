@@ -4,3 +4,4 @@ Class | Description
 [ChaoticaLesson](https://github.com/ChaoticaDev/LingoIO/wiki/ChaoticaLesson) | Lesson, contains list of lessons.
 [ChaoticaQuestion](https://github.com/ChaoticaDev/LingoIO/wiki/ChaoticaQuestion) | Question, examine question.
 [ChaoticaTarget](https://github.com/ChaoticaDev/LingoIO/wiki/ChaoticaTarget) | Target, list of possible answers for question.
+[ChaoticaTarget](https://github.com/ChaoticaDev/LingoIO/wiki/ChaoticaTarget) | Words, English Spanish words.
