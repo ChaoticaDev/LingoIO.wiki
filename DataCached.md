@@ -5,7 +5,7 @@ Variable Type | Variable Name | Description
 ------------ | ------------- | -------------
 Dictionary<String, Dictionary<String, List<String>>> | VocabularyCache | Keeps list of vocab words
 
-# ChaoticaCourse
+# DataCached
 -----
 
 `private void CacheInit() //Initialize cache containers`
