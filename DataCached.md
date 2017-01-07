@@ -3,7 +3,7 @@
 
 Variable Type | Variable Name | Description
 ------------ | ------------- | -------------
-Dictionary<String, Dictionary<String, List<String>>> | VocabularyCache | Keeps list of vocab words
+Dictionary&lt;String, Dictionary&lt;String, List&lt;String&gt;&gt;&gt; | VocabularyCache | Keeps list of vocab words
 
 # DataCached
 -----
