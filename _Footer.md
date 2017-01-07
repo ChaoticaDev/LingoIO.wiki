@@ -1,5 +1,3 @@
-![Screenshot](https://github.com/ChaoticaDev/LingoIO/blob/master/ss/ex4.png)
-
 Class | Description
 ------------ | -------------
 [ChaoticaCourse](https://github.com/ChaoticaDev/LingoIO/wiki/ChaoticaCourse) | Courses, contains list of courses.
