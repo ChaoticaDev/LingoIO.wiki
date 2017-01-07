@@ -9,3 +9,5 @@ Welcome to the LingoIO wiki!
 [ChaoticaQuestion](https://github.com/ChaoticaDev/LingoIO/wiki/ChaoticaQuestion)
 
 [ChaoticaTarget](https://github.com/ChaoticaDev/LingoIO/wiki/ChaoticaTarget)
+
+[ChaoticaWord](https://github.com/ChaoticaDev/LingoIO/wiki/ChaoticaWord)
