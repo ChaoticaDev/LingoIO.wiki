@@ -1,5 +1,6 @@
 Welcome to the LingoIO wiki!
 
+![Screenshot](https://github.com/ChaoticaDev/LingoIO/blob/master/ss/ex4.png)
 
 #Classes
 [ChaoticaCourse](https://github.com/ChaoticaDev/LingoIO/wiki/ChaoticaCourse)
