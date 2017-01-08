@@ -1,5 +1,7 @@
 Welcome to the LingoIO wiki!
 
+[How To's](https://github.com/ChaoticaDev/LingoIO/wiki/How-To)
+
 ![Screenshot](https://github.com/ChaoticaDev/LingoIO/blob/master/ss/ex4.png)
 
 #Classes
