@@ -1,3 +1,6 @@
+Follow us on [Twitter](https://twitter.com/ChaoticaDev/)
+Like us on [Facebook](https://facebook.com/ChaoticaDev/)
+
 Class | Description
 ------------ | -------------
 [ChaoticaCourse](https://github.com/ChaoticaDev/LingoIO/wiki/ChaoticaCourse) | Courses, contains list of courses.
